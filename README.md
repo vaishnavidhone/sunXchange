@@ -28,7 +28,3 @@ Turning surplus energy into shared opportunity, one household at a time.
 <p align="center">
   <b>GENERATE ⚡ SHARE ⚡ SUSTAIN</b>
 </p>
-
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=22C55E&height=100&section=footer&text=The%20future%20is%20shared.&fontSize=20&fontColor=ffffff](https://capsule-render.vercel.app/api?type=waving\&color=22C55E\&height=100\&section=footer\&text=The%20future%20is%20shared.\&fontSize=20\&fontColor=ffffff)" width="100%" />
-\</p>
