@@ -1,8 +1,6 @@
 # SunXchange Product Requirements Document
 
 **Document status:** Proposed product baseline for academic prototype  
-**Version:** 1.0  
-**Date:** 5 December 2026  
 **Primary audience:** Four-member beginner engineering team, faculty reviewers, pilot-community stakeholders  
 **Product type:** Simulated peer-to-peer energy marketplace and community energy-management platform
 
