@@ -1,0 +1,58 @@
+{
+  "pages": {
+    "/_app": []
+  },
+  "devFiles": [],
+  "polyfillFiles": [
+    "static/chunks/0cz1d0mv5g_q7.js"
+  ],
+  "lowPriorityFiles": [
+    "static/Gs8AvdxFLGq41TtlG99qX/_buildManifest.js",
+    "static/Gs8AvdxFLGq41TtlG99qX/_ssgManifest.js",
+    "static/Gs8AvdxFLGq41TtlG99qX/_clientMiddlewareManifest.js"
+  ],
+  "rootMainFiles": [
+    "static/chunks/310vm2bl3xxpt.js",
+    "static/chunks/40wec9cq5kuxs.js",
+    "static/chunks/39_j1bdzreq0m.js",
+    "static/chunks/2ijzw_0284lma.js",
+    "static/chunks/turbopack-2u1d16houkiyo.js"
+  ],
+  "rootMainFilesTree": {},
+  "pagesChunkGroupBootstrapParams": {
+    "/page": {
+      "otherChunks": [
+        "static/chunks/310vm2bl3xxpt.js",
+        "static/chunks/40wec9cq5kuxs.js",
+        "static/chunks/39_j1bdzreq0m.js",
+        "static/chunks/2ijzw_0284lma.js"
+      ],
+      "runtimeModuleIds": [
+        94553
+      ]
+    },
+    "/_not-found/page": {
+      "otherChunks": [
+        "static/chunks/310vm2bl3xxpt.js",
+        "static/chunks/40wec9cq5kuxs.js",
+        "static/chunks/39_j1bdzreq0m.js",
+        "static/chunks/2ijzw_0284lma.js"
+      ],
+      "runtimeModuleIds": [
+        94553
+      ]
+    },
+    "/_global-error/page": {
+      "otherChunks": [
+        "static/chunks/310vm2bl3xxpt.js",
+        "static/chunks/40wec9cq5kuxs.js",
+        "static/chunks/39_j1bdzreq0m.js",
+        "static/chunks/2ijzw_0284lma.js"
+      ],
+      "runtimeModuleIds": [
+        94553
+      ]
+    }
+  },
+  "chunkLoadingGlobal": "TURBOPACK"
+}
